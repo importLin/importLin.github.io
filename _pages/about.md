@@ -21,8 +21,8 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 
 ### Conference Papers (Japanese)
 
+- **Lin Haiwei**, 今泉祥子, 貴家仁志, “Video Transformerを⽤いた圧縮可能暗号化によるプライバシー保護⾏動認識,” 電子情報通信学会 信号処理シンポジウム, no.A6-3, 6 pages, 水戸市, 2025年11月27日.（**口頭発表**）
+
 - **Lin Haiwei**, 今泉祥子, 貴家仁志, “プライバシー保護を考慮したConvMixerのための安全性の強化,” 電子情報通信学会 信号処理シンポジウム, no.A4-1, 6 pages, 京都市, 2023年11月8日.（**口頭発表**）
 
-- **Lin Haiwei**, 今泉祥子, 貴家仁志,
-“プライバシー保護を考慮したVision Transformerのための画像暗号化法の拡張,”
-電子情報通信学会 SIP研究会, vol.123, no.152 (SIP2023-46), pp.1-6, 吹田市, 2023年8月7日.（**口頭発表**）
+- **Lin Haiwei**, 今泉祥子, 貴家仁志, “プライバシー保護を考慮したVision Transformerのための画像暗号化法の拡張,” 電子情報通信学会 SIP研究会, vol.123, no.152 (SIP2023-46), pp.1-6, 吹田市, 2023年8月7日.（**口頭発表**）
