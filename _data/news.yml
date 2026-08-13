@@ -1,0 +1,19 @@
+# 首页 News 列表。
+#
+# 用法：把最新的一条加在最上面（本文件按从新到旧手工排序，模板不会自动排序）。
+# 首页默认只显示最近 5 条，数量在 _pages/about.md 的 `limit:` 处调整。
+#
+# date    显示在左侧的日期，写成什么就显示什么，建议统一用 "YYYY.MM"
+# content 正文，支持 Markdown（可以写 [链接](url) 和 **加粗**）
+
+- date: "2026.05"
+  content: "Our paper “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://arxiv.org/abs/2605.05692)” has been accepted to **IEEE ICIP 2026**."
+
+- date: "2025.11"
+  content: "Presented “Video Transformerを用いた圧縮可能暗号化によるプライバシー保護行動認識” at 電子情報通信学会 信号処理シンポジウム, Mito. (Oral)"
+
+- date: "2025.09"
+  content: "Our paper “[Effective Fine-Tuning of Vision Transformers with Low-Rank Adaptation for Privacy-Preserving Image Classification](https://arxiv.org/abs/2507.11943)” was presented at **IEEE GCCE 2025**, Osaka. (Oral)"
+
+- date: "2024.11"
+  content: "Our paper “[Privacy-Preserving ConvMixer Without Any Accuracy Degradation Using Compressible Encrypted Images](https://www.mdpi.com/2078-2489/15/11/723)” was published in *Information*."

@@ -9,6 +9,17 @@ redirect_from:
 
 This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate School of Informatics at Chiba University, under the supervision of Assoc. Prof. [Shoko Imaizumi](https://msp.chiba-u.net/shoko_imaizumi/). My research focuses on visual privacy protection, exploring methods to generate visually uninformative images / videos that remain recognizable to AI models. These works are supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
 
+## News
+
+<ul class="news-list">
+{% for item in site.data.news limit: 5 %}
+  <li>
+    <span class="news-date">{{ item.date }}</span>
+    <span class="news-body">{{ item.content | markdownify | remove_first: '<p>' | remove: '</p>' }}</span>
+  </li>
+{% endfor %}
+</ul>
+
 ## Publication
 
 ### Journal Articles
@@ -16,6 +27,8 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 - **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Privacy-Preserving ConvMixer Without Any Accuracy Degradation Using Compressible Encrypted Images](https://www.mdpi.com/2078-2489/15/11/723),” Information, vol.15, no.723, November 2024.
 
 ### Conference Papers
+
+- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://arxiv.org/abs/2605.05692),” in Proc. of IEEE International Conference on Image Processing, Tampere, Finland, 13th-17th September, 2026. (**ICIP 2026, to appear**)
 
 - **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Effective Fine-Tuning of Vision Transformers with Low-Rank Adaptation for Privacy-Preserving Image Classification](https://arxiv.org/abs/2507.11943),” in Proc. of IEEE Global Conference on Consumer Electronics, Osaka, Japan, 26th September, 2025. (**GCCE 2025 Oral**)
 
@@ -26,3 +39,18 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 - **Lin Haiwei**, 今泉祥子, 貴家仁志, “プライバシー保護を考慮したConvMixerのための安全性の強化,” 電子情報通信学会 信号処理シンポジウム, no.A4-1, 6 pages, 京都市, 2023年11月8日.（**口頭発表**）
 
 - **Lin Haiwei**, 今泉祥子, 貴家仁志, “プライバシー保護を考慮したVision Transformerのための画像暗号化法の拡張,” 電子情報通信学会 SIP研究会, vol.123, no.152 (SIP2023-46), pp.1-6, 吹田市, 2023年8月7日.（**口頭発表**）
+
+{% if site.data.photos and site.data.photos.size > 0 %}
+
+## Photos
+
+<ul class="photo-grid">
+{% for p in site.data.photos %}
+  <li>
+    <img src="{{ '/images/photos/' | append: p.file | relative_url }}"
+         alt="{{ p.alt }}" loading="lazy">
+    {% if p.caption %}<span class="photo-caption">{{ p.caption }}</span>{% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endif %}
