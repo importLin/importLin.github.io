@@ -1,4 +1,5 @@
 ---
+published: false  # 占位内容，暂不发布；删除本行即可恢复
 title: "Teaching experience 1"
 collection: teaching
 type: "Undergraduate course"

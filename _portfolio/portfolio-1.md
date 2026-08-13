@@ -1,4 +1,5 @@
 ---
+published: false  # 占位内容，暂不发布；删除本行即可恢复
 title: "Portfolio item number 1"
 excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
 collection: portfolio

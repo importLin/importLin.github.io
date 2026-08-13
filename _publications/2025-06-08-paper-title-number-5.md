@@ -1,4 +1,5 @@
 ---
+published: false  # 占位内容，暂不发布；删除本行即可恢复
 title: "Paper Title Number 5, with math $$E=mc^2$$"
 collection: publications
 category: conferences
