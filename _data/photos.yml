@@ -1,0 +1,25 @@
+# 首页「Photos」相册。用法分三步：
+#
+# 1. 压缩照片（会自动缩到 1600px、转 JPEG、清除 EXIF 里的 GPS 定位）：
+#
+#        python3 scripts/optimize_photos.py ~/Desktop/你的照片文件夹
+#
+#    处理结果会输出到 images/photos/，脚本会打印出生成的文件名。
+#
+# 2. 把文件名照下面的格式填到本文件里，取消注释即可。
+#
+# 3. 照片一旦 push 就是公开的，而且会永久留在 git 历史里（即使之后删掉文件，
+#    别人仍能从旧 commit 翻出来）。合影请先确认同框的人同意。
+#
+# 字段说明：
+#   file    images/photos/ 下的文件名，只写文件名，不要写路径
+#   alt     图片描述，给读屏软件和图片加载失败时用（无障碍需要，请务必填）
+#   caption 显示在图片下方的说明文字，可省略
+
+# - file: gcce2025-osaka.jpg
+#   alt: "Presenting at IEEE GCCE 2025 in Osaka"
+#   caption: "IEEE GCCE 2025, Osaka"
+#
+# - file: sip-symposium-mito.jpg
+#   alt: "Oral presentation at the IEICE Signal Processing Symposium in Mito"
+#   caption: "信号処理シンポジウム, Mito"
