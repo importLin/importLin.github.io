@@ -192,6 +192,16 @@ exclude:
   - README
   - tmp
   - vendor
+  # 以下为模板自带的工具/残留，不需要发布到站点（否则会被 sitemap 收录）
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - scripts
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - .devcontainer
 keep_files:
   - .git
   - .svn
