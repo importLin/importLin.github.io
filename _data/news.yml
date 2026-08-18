@@ -7,7 +7,7 @@
 # content 正文，支持 Markdown（可以写 [链接](url) 和 **加粗**）
 
 - date: "2026.05"
-  content: "Our paper “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://arxiv.org/abs/2605.05692)” has been accepted to **IEEE ICIP 2026**."
+  content: "Our paper “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://ieeexplore.ieee.org/document/11630024)” has been accepted to **IEEE ICIP 2026**. ([arXiv](https://arxiv.org/abs/2605.05692))"
 
 - date: "2025.11"
   content: "Presented “Video Transformerを用いた圧縮可能暗号化によるプライバシー保護行動認識” at 電子情報通信学会 信号処理シンポジウム, Mito. (Oral)"

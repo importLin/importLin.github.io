@@ -28,7 +28,7 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 
 ### Conference Papers
 
-- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://arxiv.org/abs/2605.05692),” in Proc. of IEEE International Conference on Image Processing, Tampere, Finland, 13th-17th September, 2026. (**ICIP 2026, to appear**)
+- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://ieeexplore.ieee.org/document/11630024),” in Proc. of IEEE International Conference on Image Processing, pp.1-6, Tampere, Finland, 13th-17th September, 2026. (**ICIP 2026**) [[arXiv](https://arxiv.org/abs/2605.05692)]
 
 - **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Effective Fine-Tuning of Vision Transformers with Low-Rank Adaptation for Privacy-Preserving Image Classification](https://arxiv.org/abs/2507.11943),” in Proc. of IEEE Global Conference on Consumer Electronics, Osaka, Japan, 26th September, 2025. (**GCCE 2025 Oral**)
 
