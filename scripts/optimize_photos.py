@@ -8,13 +8,27 @@
 原图不会被改动，结果统一输出到 images/photos/，转成 JPEG。
 输出文件名会规范化成小写、空格转连字符，方便写进 _data/photos.yml。
 
-依赖 Pillow（已安装）。HEIC 需要额外的 pillow-heif，若未安装会跳过并提示。
+依赖 Pillow。注意本机装了多个 Python，只有 anaconda 那个带 Pillow，
+所以 `python3` 具体指向哪个解释器会影响能否直接运行。若报缺少 Pillow，
+按脚本给出的提示操作即可。
+
+HEIC 需要额外的 pillow-heif，若未安装会跳过并提示。
 """
 
 import sys
 import pathlib
 
-from PIL import Image, ImageOps
+try:
+    from PIL import Image, ImageOps
+except ImportError:
+    sys.exit(
+        "找不到 Pillow。本机的 python3 可能指向了没装 Pillow 的解释器。\n"
+        "任选一种：\n"
+        "  1) 用已装好 Pillow 的解释器直接跑：\n"
+        "     ~/opt/anaconda3/bin/python3 scripts/optimize_photos.py <照片路径>\n"
+        "  2) 给当前的 python3 装上：\n"
+        "     python3 -m pip install Pillow\n"
+    )
 
 # 长边最大像素。网页最宽约 800px，2 倍图给高分屏用，1600 足够。
 MAX_EDGE = 1600
