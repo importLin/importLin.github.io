@@ -17,9 +17,9 @@ I am now extending this work to vision-language models, and I am moving toward A
 
 When a video is sent to a cloud AI service for analysis, everything in it becomes visible to the server: faces, homes, screens. Conventional encryption protects the video on the way there, but it has to be decrypted before a model can analyze it.
 
-My work lets the model analyze the video while it stays encrypted. A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. The key also acts as access control: a model with the right key works as usual, and a model without it gets nothing.
+My work lets the model analyze the video **while it stays encrypted**. A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, **without decrypting it and without retraining**. The key also acts as **access control**: a model with the right key works as usual, and a model without it gets nothing.
 
-Unlike earlier methods of this kind, ours keeps working after lossy compression such as H.264, which every video goes through to save bandwidth (ICIP 2026, [code](https://github.com/importLin/CFE)).
+Almost every video is compressed before it is sent, to save bandwidth. This compression is lossy: it throws away fine detail that viewers would barely notice. In an encrypted video, however, that detail is the content itself, so with earlier methods of this kind the model can no longer read the video once it has been compressed. **Ours keeps working after lossy compression** such as H.264 (ICIP 2026, [code](https://github.com/importLin/CFE)).
 
 {% include research-card.html %}
 
