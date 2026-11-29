@@ -9,7 +9,13 @@ redirect_from:
 
 I am a Ph.D. student at the Graduate School of Informatics, Chiba University, advised by Assoc. Prof. [Shoko Imaizumi](https://msp.chiba-u.net/shoko_imaizumi/), and expect to graduate in 2028.
 
-I work on **privacy-preserving visual recognition that survives lossy compression**. A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026).
+I work on **privacy-preserving visual recognition that survives lossy compression**: a video is encrypted before it leaves the device, an AI model can still recognize it without decrypting it, and this keeps working after the video is compressed to save bandwidth. [See how it works ↓](#research)
+
+I am now extending this work to vision-language models, and I am interested in visual anonymization, adversarial examples, and AI security more broadly. My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
+
+## Research {#research}
+
+A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026).
 
 <figure class="research-card">
   <a href="{{ '/images/research-overview.webp' | relative_url }}" target="_blank" rel="noopener">
@@ -28,8 +34,6 @@ Alongside compression, I have worked on two other constraints of deploying this 
 **What I'm doing now.** I am extending this work from classification models to vision-language models (VLMs), with early results showing that a VLM can answer questions about encrypted images. Alongside this, I am building up my background in AI security.
 
 **Interests.** Beyond my thesis, I am interested in visual anonymization (hiding identity while keeping content useful) and in adversarial examples, particularly as a way to keep unauthorized models from extracting information from images.
-
-My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
 
 ## News
 
