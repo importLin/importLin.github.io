@@ -11,7 +11,7 @@ I am a Ph.D. student at the Graduate School of Informatics, Chiba University, ad
 
 I work on **privacy-preserving visual recognition that survives lossy compression**: a video is encrypted before it leaves the device, an AI model can still recognize it without decrypting it, and this keeps working after the video is compressed to save bandwidth. [See how it works ↓](#research)
 
-I am now extending this work to vision-language models, and I am interested in visual anonymization, adversarial examples, and AI security more broadly. My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
+I am now extending this work to vision-language models, and I am moving toward AI security more broadly. Anonymization and pseudonymization are a second interest. My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
 
 ## Research {#research}
 
@@ -19,7 +19,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 {% include research-card.html %}
 
-**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images.
+**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security and building up my background in the area, in particular adversarial examples, as a way to keep unauthorized models from extracting information from images.
 
 **Interests.** Beyond my thesis, I am interested in two ways of protecting who appears in a video:
 
