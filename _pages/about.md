@@ -34,6 +34,8 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 
 ### Conference Papers (Japanese)
 
+- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “LoRA-ViT in key-based domain adaptation for learnable image encryption,” 電子情報通信学会 EMM研究会, vol.126, no.112 (EMM2026-51), pp.212-217, 札幌市, 2026年7月14日.（**口頭発表**）
+
 - **Lin Haiwei**, 今泉祥子, 貴家仁志, “Video Transformerを⽤いた圧縮可能暗号化によるプライバシー保護⾏動認識,” 電子情報通信学会 信号処理シンポジウム, no.A6-3, 6 pages, 水戸市, 2025年11月27日.（**口頭発表**）
 
 - **Lin Haiwei**, 今泉祥子, 貴家仁志, “プライバシー保護を考慮したConvMixerのための安全性の強化,” 電子情報通信学会 信号処理シンポジウム, no.A4-1, 6 pages, 京都市, 2023年11月8日.（**口頭発表**）

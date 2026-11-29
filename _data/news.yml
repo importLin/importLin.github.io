@@ -6,6 +6,9 @@
 # date    显示在左侧的日期，写成什么就显示什么，建议统一用 "YYYY.MM"
 # content 正文，支持 Markdown（可以写 [链接](url) 和 **加粗**）
 
+- date: "2026.07"
+  content: "Presented “LoRA-ViT in key-based domain adaptation for learnable image encryption” at 電子情報通信学会 EMM研究会, Sapporo. (Oral)"
+
 - date: "2026.05"
   content: "Our paper “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://ieeexplore.ieee.org/document/11630024)” has been accepted to **IEEE ICIP 2026**. ([arXiv](https://arxiv.org/abs/2605.05692))"
 
