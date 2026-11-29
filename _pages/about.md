@@ -15,7 +15,7 @@ I am now extending this work to vision-language models, and I am moving toward A
 
 ## Research {#research}
 
-A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026). The key is access control for the model: an authorized model works as usual, an unauthorized one gets nothing.
+A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026, [code](https://github.com/importLin/CFE)). The key is access control for the model: an authorized model works as usual, an unauthorized one gets nothing.
 
 {% include research-card.html %}
 
@@ -47,7 +47,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 ### Conference Papers
 
-- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://ieeexplore.ieee.org/document/11630024),” in Proc. of IEEE International Conference on Image Processing, pp.1-6, Tampere, Finland, 13th-17th September, 2026. (**ICIP 2026**) [[arXiv](https://arxiv.org/abs/2605.05692)]
+- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[CFE-PPAR: Compression-Friendly Encryption for Privacy-Preserving Action Recognition Leveraging Video Transformers](https://ieeexplore.ieee.org/document/11630024),” in Proc. of IEEE International Conference on Image Processing, pp.1-6, Tampere, Finland, 13th-17th September, 2026. (**ICIP 2026**) [[arXiv](https://arxiv.org/abs/2605.05692)] [[code](https://github.com/importLin/CFE)]
 
 - **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Effective Fine-Tuning of Vision Transformers with Low-Rank Adaptation for Privacy-Preserving Image Classification](https://arxiv.org/abs/2507.11943),” in Proc. of IEEE Global Conference on Consumer Electronics, Osaka, Japan, 26th September, 2025. (**GCCE 2025 Oral**)
 
