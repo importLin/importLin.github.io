@@ -24,7 +24,7 @@ This is Haiwei LIN. I am currently pursuing my Ph.D. degree in the Graduate Scho
 
 ### Journal Articles
 
-- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Privacy-Preserving ConvMixer Without Any Accuracy Degradation Using Compressible Encrypted Images](https://www.mdpi.com/2078-2489/15/11/723),” Information, vol.15, no.723, November 2024.
+- **Haiwei Lin**, Shoko Imaizumi, and Hitoshi Kiya, “[Privacy-Preserving ConvMixer Without Any Accuracy Degradation Using Compressible Encrypted Images](https://www.mdpi.com/2078-2489/15/11/723),” Information, vol.15, no.11, 723, November 2024.
 
 ### Conference Papers
 
