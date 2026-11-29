@@ -202,6 +202,8 @@ exclude:
   - CONTRIBUTING.md
   - docker-compose.yaml
   - .devcontainer
+  # 首页示意图的源文件与渲染脚本，只在本地使用（下划线开头本来就不会发布，这里显式写出）
+  - _dev
 keep_files:
   - .git
   - .svn

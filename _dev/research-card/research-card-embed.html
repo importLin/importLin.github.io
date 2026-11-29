@@ -1,0 +1,121 @@
+<style>
+.rc{--rc-bg:#f5f5f3;--rc-card:#fff;--rc-line:#e2e1dc;--rc-text:#1f1f1d;--rc-sub:#5f5e5a;--rc-mute:#8a8983;--rc-acc:#378add;
+--rc-ok-bg:#eaf3de;--rc-ok:#27500a;--rc-no-bg:#fcebeb;--rc-no:#791f1f;
+max-width:860px;margin:1.5rem auto;padding:20px;border-radius:12px;background:var(--rc-bg);font-family:inherit;color:var(--rc-text);box-sizing:border-box}
+@media (prefers-color-scheme:dark){.rc{--rc-bg:#1f2023;--rc-card:#2a2b2f;--rc-line:#3a3b40;--rc-text:#ececea;--rc-sub:#b4b2a9;--rc-mute:#888780;--rc-acc:#85b7eb;
+--rc-ok-bg:#27500a;--rc-ok:#c0dd97;--rc-no-bg:#791f1f;--rc-no:#f7c1c1}}
+.rc *{box-sizing:border-box}
+.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:600px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
+.rc-sec{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--rc-sub);margin:4px 0 -2px}
+.rc-sec:not(:first-child){margin-top:10px}
+.rc-secsub{display:block;font-weight:400;color:var(--rc-mute);margin-top:2px}
+.rc-note{font-size:12px;color:var(--rc-mute);margin:12px 0 0;line-height:1.5}
+.rc-card{background:var(--rc-card);border:1px solid var(--rc-line);border-radius:12px;padding:14px;display:flex;flex-direction:column}
+.rc-card.rc-main{border:2px solid var(--rc-acc)}
+.rc-step{font-size:12px;color:var(--rc-mute);margin:0}
+.rc-title{font-size:17px;font-weight:600;margin:0 0 10px;color:var(--rc-text)}
+.rc-pair{display:flex;align-items:center;gap:8px}
+.rc-pair figure+.rc-tag,.rc-pair .rc-tag{margin-bottom:18px}
+.rc-pair figure{flex:1;min-width:0;margin:0}
+.rc img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.rc img.rc-strip{aspect-ratio:8/3}
+.rc figcaption{font-size:11px;color:var(--rc-mute);margin-top:4px;text-align:center}
+.rc .rc-pair>img{flex:1;min-width:0;width:0}
+.rc-vid{position:relative;display:block}
+.rc-pair>.rc-vid{flex:1;min-width:0}
+.rc-fn{position:absolute;left:6px;bottom:6px;font:11px ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.68);color:#fff;border-radius:6px;padding:2px 6px}
+.rc-badge{position:absolute;left:6px;top:6px;font-size:11px;font-weight:600;border-radius:6px;padding:2px 7px}
+.rc-bno{background:#a32d2d;color:#fff}
+.rc-bok{background:#3b6d11;color:#fff}
+.rc-dec{margin-top:12px;padding-top:12px;border-top:1px dashed var(--rc-line)}
+.rc-declab{font-size:12px;color:var(--rc-mute);margin:0 0 8px}
+.rc-dec .rc-tag{display:inline-flex;align-items:center;gap:4px;margin:0}
+.rc-pair>.rc-vid.rc-small{flex:0 0 34%}
+.rc-decnote{flex:1;font-size:12px;color:var(--rc-sub);line-height:1.45;margin:0}
+.rc-tile{flex:1;min-width:0;aspect-ratio:4/3;border:1px dashed var(--rc-line);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;line-height:1.4;color:var(--rc-sub);text-align:center;padding:8px}
+.rc-tile strong{font-size:13px;color:var(--rc-text);font-weight:600}
+.rc-ic.rc-inl{width:13px;height:13px;vertical-align:-2px;margin-right:4px}
+.rc-ic.rc-big{width:30px;height:30px;color:var(--rc-acc)}
+ul.rc-cap{list-style:disc;padding-left:18px}
+ul.rc-cap li{margin:0 0 4px}
+.rc-arrow{color:var(--rc-mute);font-size:16px}
+.rc-q{font-size:13px;color:var(--rc-sub);margin:8px 0 0;font-style:italic}
+.rc-row{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:12px;color:var(--rc-sub)}
+.rc-row span:first-child{width:84px;flex:none;display:flex;align-items:center;gap:6px}
+.rc-ic{width:16px;height:16px;flex:none;color:var(--rc-sub)}
+.rc-q .rc-ic{vertical-align:-3px;margin-right:6px}
+.rc-ans{flex:1;border-radius:8px;padding:6px 8px;line-height:1.4}
+.rc-ok{background:var(--rc-ok-bg);color:var(--rc-ok)}
+.rc-no{background:var(--rc-no-bg);color:var(--rc-no)}
+.rc-tag{flex:none;font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--rc-sub);border:1px solid var(--rc-line);border-radius:8px;padding:4px 8px}
+.rc-cap{font-size:13px;color:var(--rc-sub);line-height:1.5;margin:auto 0 0;padding-top:10px}
+</style>
+<div class="rc" role="group" aria-label="How my research works: encrypt, authorize, and survive compression">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="rc-i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+    <symbol id="rc-i-model" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><path d="M9 13v2M15 13v2M2 13v3M22 13v3"/></symbol>
+    <symbol id="rc-i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="rc-i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+  </defs></svg>
+  <div class="rc-grid">
+    <p class="rc-sec">How it works</p>
+    <div class="rc-card">
+      <p class="rc-step">Step 1</p><p class="rc-title">Encryption</p>
+      <div class="rc-pair">
+        <span class="rc-vid"><img src="images/original.jpg" alt="Frame of the original video: two people opening gifts"><span class="rc-fn">&#9654; clip.mp4</span></span>
+        <span class="rc-arrow" aria-hidden="true">&rarr;</span>
+        <span class="rc-vid"><img src="images/encrypted.jpg" alt="The same frame of the encrypted video; it looks like colored noise"><span class="rc-fn">&#9654; clip_enc.mp4</span></span>
+      </div>
+      <p class="rc-q">Who can see what is in the video?</p>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-user"/></svg>You</span><div class="rc-ans rc-ok">Everything (has the key).</div></div>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-server"/></svg>Server</span><div class="rc-ans rc-no">Only noise (no key).</div></div>
+      <ul class="rc-cap"><li>Every frame is scrambled with a secret key before the video leaves the device.</li><li>The result is still an ordinary, playable .mp4 file.</li></ul>
+    </div>
+    <div class="rc-card">
+      <p class="rc-step">Step 2</p><p class="rc-title">Authorized inference</p>
+      <div class="rc-pair">
+        <span class="rc-vid"><img src="images/encrypted.jpg" alt="Frame of the encrypted video"><span class="rc-fn">&#9654; clip_enc.mp4</span></span>
+        <span class="rc-arrow" aria-hidden="true">&rarr;</span>
+        <div class="rc-tile"><svg class="rc-ic rc-big" aria-hidden="true"><use href="#rc-i-model"/></svg><strong>Video Transformer</strong><span><svg class="rc-ic rc-inl" aria-hidden="true"><use href="#rc-i-key"/></svg>parameters transformed with the secret key</span></div>
+      </div>
+      <p class="rc-q"><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-user"/></svg>&ldquo;What are the people doing?&rdquo;</p>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-model"/></svg>With key</span><div class="rc-ans rc-ok">Opening gifts at a baby shower.</div></div>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-model"/></svg>No key</span><div class="rc-ans rc-no">Nothing recognizable.</div></div>
+      <ul class="rc-cap"><li>The model, running on the server, reads the encrypted video directly, without decrypting it.</li><li>Only a model transformed with the same key can read it. No retraining is needed.</li></ul>
+    </div>
+    <p class="rc-sec">What happens under lossy compression <span class="rc-secsub">To save bandwidth, video is compressed before it is sent, and that compression discards data.</span></p>
+    <div class="rc-card">
+      <p class="rc-step">Earlier encryption</p><p class="rc-title">Fails after lossy compression</p>
+      <div class="rc-pair">
+        <figure><span class="rc-vid"><img src="images/others_encrypted.jpg" alt="Frame of the encrypted video"><span class="rc-fn">&#9654; clip_enc.mp4</span></span><figcaption>Encrypted</figcaption></figure>
+        <span class="rc-tag" aria-label="then lossy H.264 compression">H.264 &rarr;</span>
+        <figure><span class="rc-vid"><img src="images/others_encrypted_compressed.jpg" alt="Frame of the encrypted video after compression; still noise"></span><figcaption>Still encrypted</figcaption></figure>
+      </div>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-model"/></svg>With key</span><div class="rc-ans rc-no">Nothing recognizable.</div></div>
+      <div class="rc-dec">
+        <div class="rc-pair">
+          <span class="rc-tag"><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-key"/></svg>Decrypt &rarr;</span>
+          <span class="rc-vid rc-small"><img src="images/others_after_jpeg.jpg" alt="Decrypted frame; badly distorted"><span class="rc-badge rc-bno">Distorted</span></span>
+          <p class="rc-decnote">You cannot recover the video either.</p>
+        </div>
+      </div>
+    </div>
+    <div class="rc-card rc-main">
+      <p class="rc-step">Compression-friendly encryption (my research)</p><p class="rc-title">Works after lossy compression</p>
+      <div class="rc-pair">
+        <figure><span class="rc-vid"><img src="images/encrypted.jpg" alt="Frame of the encrypted video"><span class="rc-fn">&#9654; clip_enc.mp4</span></span><figcaption>Encrypted</figcaption></figure>
+        <span class="rc-tag" aria-label="then lossy H.264 compression">H.264 &rarr;</span>
+        <figure><span class="rc-vid"><img src="images/encrypted_compressed.jpg" alt="Frame of the encrypted video after compression; still noise"></span><figcaption>Still encrypted</figcaption></figure>
+      </div>
+      <div class="rc-row"><span><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-model"/></svg>With key</span><div class="rc-ans rc-ok">Opening gifts at a baby shower.</div></div>
+      <div class="rc-dec">
+        <div class="rc-pair">
+          <span class="rc-tag"><svg class="rc-ic" aria-hidden="true"><use href="#rc-i-key"/></svg>Decrypt &rarr;</span>
+          <span class="rc-vid rc-small"><img src="images/ours_after_jpeg.jpg" alt="Decrypted frame; intact"><span class="rc-badge rc-bok">Intact</span></span>
+          <p class="rc-decnote">You get the original video back.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

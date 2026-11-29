@@ -72,3 +72,27 @@ h3 { font-size: 19px !important; }
   opacity: 0.75;
   line-height: 1.35;
 }
+
+/* 首页简介里的研究示意图（images/research-overview.webp），点击看原图 */
+.research-card {
+  display: block;
+  margin: 1.5em 0;
+}
+
+.research-card a {
+  display: block;
+}
+
+.research-card img {
+  display: block;
+  width: 100%;
+  max-width: 860px;       /* 图本身是 2 倍图（1720px 宽），限制到 860 以保证高分屏清晰 */
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.research-card figcaption {
+  margin-top: 0.5em;
+  text-align: center;     /* 字号和颜色沿用主题的 figcaption 样式 */
+}
