@@ -19,7 +19,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 {% include research-card.html %}
 
-**What I'm doing now.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM can also work directly on images encrypted with our scheme.
+**What I'm doing now.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images.
 
 **Interests.** Beyond my thesis, I am interested in visual anonymization (hiding identity while keeping content useful) and in adversarial examples, particularly as a way to keep unauthorized models from extracting information from images.
 
