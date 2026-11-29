@@ -19,7 +19,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 {% include research-card.html %}
 
-**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security and building up my background in the area, in particular adversarial examples, as a way to keep unauthorized models from extracting information from images.
+**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security, in particular pseudonymization methods that remove the task-irrelevant sensitive entities from what a model sees at inference time.
 
 **Interests.** Beyond my thesis, I am interested in two ways of protecting who appears in a video:
 
