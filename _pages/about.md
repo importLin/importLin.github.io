@@ -21,7 +21,10 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 **What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images.
 
-**Interests.** Beyond my thesis, I am interested in visual anonymization (hiding identity while keeping content useful) and in adversarial examples, particularly as a way to keep unauthorized models from extracting information from images.
+**Interests.** Beyond my thesis, I am interested in two ways of protecting who appears in a video:
+
+- **Anonymization** removes identity for good, for example by blurring faces or replacing them with generated ones. Nobody can tell who was there, and it cannot be undone.
+- **Pseudonymization** gives each person a stand-in that stays the same throughout the video. Viewers can follow what each person does without knowing who they are, and only an authorized party can link a stand-in back to the real person.
 
 ## News
 
