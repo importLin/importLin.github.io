@@ -72,3 +72,14 @@ h3 { font-size: 19px !important; }
   opacity: 0.75;
   line-height: 1.35;
 }
+
+/* 首页 Research 里的研究卡片（_includes/research-card.html）。
+   主题正文栏最宽只有 773px，而卡片按 860px 设计；正文栏右侧还空着 200px 以上，
+   所以视口够宽时让它向右撑到 860px，恢复设计时的双列排版。
+   1250px 这个阈值留了约 30px 余量，避免出现横向滚动条；
+   更窄时卡片自己的 @container 规则会收成单列，每张小卡占满整行。 */
+@media (min-width: 1250px) {
+  .page__content .rc {
+    width: 860px;
+  }
+}

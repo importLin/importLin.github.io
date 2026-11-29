@@ -18,9 +18,10 @@ REPO="../.."
 IMG_OUT="$REPO/images/research-card"
 INCLUDE_OUT="$REPO/_includes/research-card.html"
 
-# The largest a frame is ever shown is ~350 CSS px (the pair in Step 1), so
-# 400 px wide is still sharp at 2x and much lighter than the 768 px sources.
-FRAME_WIDTH="${FRAME_WIDTH:-400}"
+# When the card collapses to one column a frame is shown at up to ~340 CSS px.
+# 480 is a compromise: these frames are noise and photographs, and the jump to a
+# true 2x source (680) triples the total to 900 KB.
+FRAME_WIDTH="${FRAME_WIDTH:-480}"
 QUALITY="${QUALITY:-80}"
 
 mkdir -p "$IMG_OUT"

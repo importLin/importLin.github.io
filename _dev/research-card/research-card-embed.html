@@ -1,11 +1,12 @@
 <style>
 .rc{--rc-bg:#f5f5f3;--rc-card:#fff;--rc-line:#e2e1dc;--rc-text:#1f1f1d;--rc-sub:#5f5e5a;--rc-mute:#8a8983;--rc-acc:#378add;
 --rc-ok-bg:#eaf3de;--rc-ok:#27500a;--rc-no-bg:#fcebeb;--rc-no:#791f1f;
-max-width:860px;margin:1.5rem auto;padding:20px;border-radius:12px;background:var(--rc-bg);font-family:inherit;color:var(--rc-text);box-sizing:border-box}
+max-width:860px;margin:1.5rem auto;padding:20px;border-radius:12px;background:var(--rc-bg);font-family:inherit;color:var(--rc-text);box-sizing:border-box;container-type:inline-size}
 @media (prefers-color-scheme:dark){.rc{--rc-bg:#1f2023;--rc-card:#2a2b2f;--rc-line:#3a3b40;--rc-text:#ececea;--rc-sub:#b4b2a9;--rc-mute:#888780;--rc-acc:#85b7eb;
 --rc-ok-bg:#27500a;--rc-ok:#c0dd97;--rc-no-bg:#791f1f;--rc-no:#f7c1c1}}
 .rc *{box-sizing:border-box}
 .rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@container (max-width:800px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
 .rc-sec{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--rc-sub);margin:4px 0 -2px}
 .rc-sec:not(:first-child){margin-top:10px}
