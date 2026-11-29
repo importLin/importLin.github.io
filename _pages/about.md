@@ -21,7 +21,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 **Holding up under attack.** Access control is only worth as much as what it survives. Giving every block its own independent key defeats jigsaw-puzzle-solver attacks, which reassemble a scrambled image, and costs no classification accuracy (*Information*, 2024).
 
-**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security, in particular pseudonymization methods that remove the task-irrelevant sensitive entities from what a model sees at inference time.
+**What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security, in particular pseudonymization: whatever is sensitive in an image is replaced with a stand-in before a model sees it, so the model can still do its job, and an authorized party can map a stand-in back to the original when something has to be audited.
 
 **Anonymization and pseudonymization.** There are two ways of protecting who appears in a video:
 
