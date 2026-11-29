@@ -19,12 +19,7 @@ A video is encrypted with a secret key before it leaves the device, so the serve
 
 {% include research-card.html %}
 
-Alongside compression, I have worked on two other constraints of deploying this in practice:
-
-- **Attacks.** Per-block independent keys that resist jigsaw-puzzle-solver attacks, with no loss in classification accuracy (*Information*, 2024).
-- **Many users, many keys.** Adapting a model to a new key by training only about 1% of its parameters with LoRA, instead of fine-tuning the whole model.
-
-**What I'm doing now.** I am extending this work from classification models to vision-language models (VLMs), with early results showing that a VLM can answer questions about encrypted images. Alongside this, I am building up my background in AI security.
+**What I'm doing now.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM can also work directly on images encrypted with our scheme.
 
 **Interests.** Beyond my thesis, I am interested in visual anonymization (hiding identity while keeping content useful) and in adversarial examples, particularly as a way to keep unauthorized models from extracting information from images.
 
