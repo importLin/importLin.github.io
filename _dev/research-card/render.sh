@@ -1,7 +1,9 @@
 #!/bin/bash
-# Re-render research-card-embed.html into images/research-overview.webp (2x, retina).
+# Export the card as a single flat image (2x, retina), for slides or anywhere
+# the live HTML cannot go. The site itself does NOT use this file: the front
+# page embeds the card as HTML, via publish.sh, so that it reflows on phones.
 #
-#   ./render.sh            -> writes ../../images/research-overview.webp
+#   ./render.sh            -> writes research-overview.webp next to this script
 #   SCALE=1 ./render.sh    -> 1x render, for checking layout quickly
 #   QUALITY=92 ./render.sh -> less WebP compression (bigger file)
 #
@@ -18,7 +20,7 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 WIDTH=860
 HEIGHT="${HEIGHT:-893}"
 SCALE="${SCALE:-2}"
-OUT="${OUT:-../../images/research-overview.webp}"
+OUT="${OUT:-research-overview.webp}"
 QUALITY="${QUALITY:-85}"
 TMP=".render-tmp.html"
 TMP_PNG=".render-tmp.png"
@@ -48,8 +50,8 @@ trap 'rm -f "$TMP" "$TMP_PNG"' EXIT
   --virtual-time-budget=4000 \
   "$TMP" 2>/dev/null
 
-# The card is mostly flat UI plus a few noisy frames; at q85 WebP the text stays
-# crisp and the file lands well under the 1x PNG it replaced.
+# The card is mostly flat UI plus a few noisy frames; at q85 WebP the text
+# stays crisp at a reasonable file size.
 cwebp -quiet -q "$QUALITY" -m 6 "$TMP_PNG" -o "$OUT"
 
 echo "wrote $OUT ($(du -h "$OUT" | cut -f1))"

@@ -21,3 +21,6 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+# Local export of the research card (regenerate with _dev/research-card/render.sh)
+_dev/research-card/research-overview.webp
