@@ -24,8 +24,9 @@ FRAME_WIDTH="${FRAME_WIDTH:-400}"
 QUALITY="${QUALITY:-80}"
 
 mkdir -p "$IMG_OUT"
-for src in images/*.jpg; do
-  name="$(basename "$src" .jpg)"
+for src in images/*.jpg images/*.png; do
+  [ -e "$src" ] || continue
+  name="$(basename "${src%.*}")"
   cwebp -quiet -q "$QUALITY" -m 6 -resize "$FRAME_WIDTH" 0 "$src" -o "$IMG_OUT/$name.webp"
 done
 
@@ -42,7 +43,7 @@ assert n == 1, f"expected 1 dark-mode block, removed {n}"
 
 # images/foo.jpg -> the published, resized WebP
 html, n = re.subn(
-    r'src="images/([A-Za-z0-9_]+)\.jpg"',
+    r'src="images/([A-Za-z0-9_]+)\.(?:jpg|png)"',
     lambda m: "src=\"{{ '/images/research-card/%s.webp' | relative_url }}\"" % m.group(1),
     html,
 )
