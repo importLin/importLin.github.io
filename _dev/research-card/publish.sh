@@ -30,6 +30,15 @@ for src in images/*.jpg images/*.png; do
   cwebp -quiet -q "$QUALITY" -m 6 -resize "$FRAME_WIDTH" 0 "$src" -o "$IMG_OUT/$name.webp"
 done
 
+for out in "$IMG_OUT"/*.webp; do
+  [ -e "$out" ] || continue
+  name="$(basename "$out" .webp)"
+  if [ ! -e "images/$name.jpg" ] && [ ! -e "images/$name.png" ]; then
+    rm "$out"
+    echo "removed stale $out"
+  fi
+done
+
 python3 - "$INCLUDE_OUT" <<'PY'
 import pathlib, re, sys
 
