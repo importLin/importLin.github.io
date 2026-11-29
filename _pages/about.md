@@ -11,17 +11,19 @@ I am a Ph.D. student at the Graduate School of Informatics, Chiba University, ad
 
 I work on **privacy-preserving visual recognition that survives lossy compression**: a video is encrypted before it leaves the device, an AI model can still recognize it without decrypting it, and this keeps working after the video is compressed to save bandwidth. [See how it works ↓](#research)
 
-I am now extending this work to vision-language models, and I am moving toward AI security more broadly. Anonymization and pseudonymization are a second interest. My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
+I am now extending this work to vision-language models, and I am moving toward AI security more broadly, in particular pseudonymization. My research is supported by [JST BOOST](https://www.jst.go.jp/jisedai/boost-s/en/about/index.html).
 
 ## Research {#research}
 
-A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026).
+A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026). The key is access control for the model: an authorized model works as usual, an unauthorized one gets nothing.
 
 {% include research-card.html %}
 
+**Holding up under attack.** Access control is only worth as much as what it survives. Giving every block its own independent key defeats jigsaw-puzzle-solver attacks, which reassemble a scrambled image, and costs no classification accuracy (*Information*, 2024).
+
 **What I'm currently doing.** I am working to bring this approach to vision-language models (VLMs). Our preliminary results indicate that it carries over: a VLM whose parameters are transformed with the same key can answer questions about encrypted images. Alongside this, I am moving toward AI security, in particular pseudonymization methods that remove the task-irrelevant sensitive entities from what a model sees at inference time.
 
-**Interests.** Beyond my thesis, I am interested in two ways of protecting who appears in a video:
+**Anonymization and pseudonymization.** There are two ways of protecting who appears in a video:
 
 - **Anonymization** removes identity for good, for example by blurring faces or replacing them with generated ones. Nobody can tell who was there, and it cannot be undone.
 - **Pseudonymization** gives each person a stand-in that stays the same throughout the video. Viewers can follow what each person does without knowing who they are, and only an authorized party can link a stand-in back to the real person.
