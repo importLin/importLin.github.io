@@ -12,12 +12,12 @@ I am a Ph.D. student at the Graduate School of Informatics, Chiba University, ad
 I work on **privacy-preserving visual recognition that survives lossy compression**. A video is encrypted with a secret key before it leaves the device, so the server sees only noise. An AI model whose parameters are transformed with the same key can still read it directly, without decrypting it and without retraining. Unlike earlier encryption methods, ours keeps working after the lossy compression, such as H.264, that every video goes through to save bandwidth (ICIP 2026).
 
 <figure class="research-card">
-  <a href="{{ '/images/research-overview.webp' | relative_url }}">
+  <a href="{{ '/images/research-overview.webp' | relative_url }}" target="_blank" rel="noopener">
     <img src="{{ '/images/research-overview.webp' | relative_url }}"
          width="1720" height="1786"
          alt="Diagram of the method. Step 1: a video is encrypted with a secret key, so the server sees only noise. Step 2: a Video Transformer whose parameters are transformed with the same key recognizes the encrypted video directly. Under H.264 compression, earlier encryption fails and the video cannot be recovered, while the compression-friendly encryption still works and decrypts to the original video.">
   </a>
-  <figcaption>How it works, and what changes under lossy compression. Click to enlarge.</figcaption>
+  <figcaption>How it works, and what changes under lossy compression. Click to enlarge in a new tab.</figcaption>
 </figure>
 
 Alongside compression, I have worked on two other constraints of deploying this in practice:
